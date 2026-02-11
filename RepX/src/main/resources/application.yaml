@@ -1,0 +1,25 @@
+spring:
+  data:
+    mongodb:
+      uri: ${DB_URL}
+      database: ${DB_NAME}
+      auto-index-creation: true
+  security:
+    user:
+      name: user
+      password: user
+
+  application:
+    name: RepX
+
+server:
+  port: 2024
+  
+app:
+  remember-me:
+    key: ${REMEMBER_ME_KEY}
+
+gemini:
+  api:
+    url: ${GEMINI_API_URL}
+    key: ${GEMINI_API_KEY}
