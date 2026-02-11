@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* custom theme */
+body { @apply bg-black text-gray-200; }
+.accent { color: #FF6F00; }
+.accent-bg { background: linear-gradient(90deg,#FF6F00,#000); }
+.card { @apply bg-gray-900/60 border border-gray-800 rounded-xl p-4 }
